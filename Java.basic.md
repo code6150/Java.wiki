@@ -11,8 +11,8 @@
 
 
 ### 자바 개발 툴:
-1. IntelliJ IDEA
-2. eclipse
+1. **IntelliJ IDEA**
+2. **eclipse**
 
 
 앞서 설명했다싶이, 자바는 객체지향 언어인데요.
