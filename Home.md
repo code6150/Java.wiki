@@ -7,3 +7,4 @@
 * [자바 소개](https://github.com/code6150/Java/wiki/Java.introduce)
 
 ## 기초 문법
+* [변수](https://github.com/code6150/java/wiki/Java.Variable)
