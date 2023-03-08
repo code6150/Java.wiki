@@ -4,6 +4,6 @@
 
 ## 자바 소개
 
-* 아아
+* [자바 소개](https://github.com/code6150/Java/wiki/Java.basic)
 
 ## 기초 문법
